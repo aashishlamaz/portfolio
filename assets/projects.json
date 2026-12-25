@@ -1,12 +1,83 @@
 {
   "projects": [
-    {"title": "UAE Cost of Living Calculator", "text": "Estimate a monthly budget for living in the UAE and track personal expenses.", "link": "https://github.com/aashishlamaz/UAE-Cost-of-Living-Calculator", "label": "View the code"},
-    {"title": "Sales Dashboard", "text": "A sales reporting dashboard built with React.", "link": "https://github.com/aashishlamaz/sales-dashboard", "label": "View the code"},
-    {"title": "Asset tracking across 70+ branches", "text": "Oversaw assets from procurement to disposal, with structured tracking that supported compliance and financial reporting."},
-    {"title": "HRMS v3 upgrade", "text": "Worked with an upgrade that added geo-fenced attendance and employee self-service for payroll, documents and leave balances."},
-    {"title": "Workforce analysis in Excel", "text": "PivotTable dashboards for headcount, attrition and new joiners, used in management reporting."}
+    {
+      "title": "UAE Cost of Living Calculator",
+      "text": "Estimate a monthly budget for living in the UAE and track personal expenses.",
+      "link": "https://github.com/aashishlamaz/UAE-Cost-of-Living-Calculator",
+      "label": "View the code"
+    },
+    {
+      "title": "Sales Dashboard",
+      "text": "A sales reporting dashboard built with React.",
+      "link": "https://github.com/aashishlamaz/sales-dashboard",
+      "label": "View the code"
+    },
+    {
+      "title": "Asset tracking across 70+ branches",
+      "text": "Oversaw assets from procurement to disposal, with structured tracking that supported compliance and financial reporting."
+    },
+    {
+      "title": "HRMS v3 upgrade",
+      "text": "Worked with an upgrade that added geo-fenced attendance and employee self-service for payroll, documents and leave balances."
+    },
+    {
+      "title": "Workforce analysis in Excel",
+      "text": "PivotTable dashboards for headcount, attrition and new joiners, used in management reporting."
+    }
   ],
   "marsaic": [
-    {"title": "Marsaic Clean Copy", "text": "A browser extension that copies any page link without the tracking codes. No account and no data collection.", "state": "In testing"}
+    {
+      "title": "HRM",
+      "text": "Free HR and payroll: employees, timesheets, payroll and payslips.",
+      "link": "https://marsaic.com/products/hrm",
+      "label": "See HRM"
+    },
+    {
+      "title": "Property Management",
+      "text": "Free rent and tenant software: units, leases, rent and cheques.",
+      "link": "https://marsaic.com/products/property-management",
+      "label": "See Property Management"
+    },
+    {
+      "title": "Finance",
+      "text": "Free money manager: wallets, budgets, invoices and stock.",
+      "link": "https://marsaic.com/products/finance",
+      "label": "See Finance"
+    },
+    {
+      "title": "Asset Management",
+      "text": "Free asset register with QR labels, depreciation and branch access.",
+      "link": "https://marsaic.com/products/asset-management",
+      "label": "See Asset Management"
+    },
+    {
+      "title": "Resume Builder",
+      "text": "Free CV maker with country formats, PDF and Word.",
+      "link": "https://marsaic.com/products/resume-builder",
+      "label": "See Resume Builder"
+    },
+    {
+      "title": "Health",
+      "text": "Blood sugar and blood pressure tracker with notes and charts.",
+      "link": "https://marsaic.com/products/health",
+      "label": "See Health"
+    },
+    {
+      "title": "UAE gratuity calculator",
+      "text": "Work out end-of-service pay from a basic salary and dates.",
+      "link": "https://marsaic.com/hrm/gratuitycalculator/",
+      "label": "Open the calculator"
+    },
+    {
+      "title": "Salary calculator",
+      "text": "Take-home pay after tax and social security in 26 countries.",
+      "link": "https://marsaic.com/hrm/salarycalculator/",
+      "label": "Open the calculator"
+    },
+    {
+      "title": "Clean Copy extension",
+      "text": "Copies any page link without the tracking codes. No account and no data collection.",
+      "state": "In testing"
+    }
   ]
 }
