@@ -102,7 +102,7 @@
     {
       "title": "Sales Dashboard",
       "kind": "Data and reporting",
-      "text": "Open a sales file to see totals, trends, best products and regions. The file never leaves your browser.",
+      "text": "Record orders, track payments, and see totals, trends, best products and regions. Orders stay in your own browser.",
       "link": "sales-dashboard/",
       "label": "Open the dashboard",
       "image": "assets/img/work-sales.webp"
@@ -156,7 +156,7 @@
     },
     {
       "title": "Sales Dashboard",
-      "text": "Reads a CSV file and compares each period with the one before. Its calculations have automatic tests.",
+      "text": "An order database that runs in the browser, with search, CSV import and backup. Its calculations have automatic tests.",
       "state": "React, Vite and Recharts",
       "link": "https://github.com/aashishlamaz/sales-dashboard",
       "label": "View the code"
