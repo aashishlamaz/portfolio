@@ -137,5 +137,25 @@
       "link": "https://www.youtube.com/shorts/dIGcQd4TY9g",
       "label": "Watch on YouTube"
     }
+  ],
+  "code": [
+    {
+      "title": "UAE Salary Calculator",
+      "text": "Salary, budget and spending tool that keeps each visitor's data in their own browser.",
+      "state": "HTML, CSS and JavaScript",
+      "link": "https://github.com/aashishlamaz/UAE-Cost-of-Living-Calculator",
+      "label": "View the code"
+    },
+    {
+      "title": "This website",
+      "text": "Project cards, videos and blog links all load from one data file, so it's quick to update.",
+      "state": "HTML, CSS and JavaScript",
+      "link": "https://github.com/aashishlamaz/portfolio",
+      "label": "View the code"
+    }
+  ],
+  "hiddenRepos": [
+    "sales-dashboard",
+    "biz-analysis"
   ]
 }

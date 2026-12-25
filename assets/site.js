@@ -64,26 +64,39 @@ const content = loadJson("assets/projects.json")
     document.querySelectorAll("[data-list]").forEach((el) => el.replaceChildren(...d[el.dataset.list].map((x) => (x.image ? job(x) : card(x)))));
     return d;
   })
-  .catch(() => ({ projects: [] }));
+  .catch(() => null);
 
-// New public repositories appear by themselves once they have a description on GitHub.
-// Anything already listed under Projects is skipped.
-fetch("https://api.github.com/users/aashishlamaz/repos?sort=pushed&per_page=6")
-  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-  .then(async (repos) => {
-    const listed = (await content).projects.map((p) => p.link.split("/").filter(Boolean).pop().toLowerCase());
-    const mine = repos.filter((r) => !r.fork && r.description && !listed.includes(r.name.toLowerCase()));
-    if (!mine.length) return;
-    const fmt = new Intl.DateTimeFormat("en", { day: "numeric", month: "short", year: "numeric" });
-    document.getElementById("repo-list").replaceChildren(
-      ...mine.map((r) => card({
-        title: r.name.replace(/-/g, " "),
-        text: r.description,
-        state: "Updated " + fmt.format(new Date(r.pushed_at)),
-        link: r.html_url,
-        label: "View on GitHub",
-      })));
-    document.getElementById("code").hidden = false;
+const github = (path) => fetch("https://api.github.com/" + path).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+const day = (d) => new Intl.DateTimeFormat("en", { day: "numeric", month: "short", year: "numeric" }).format(new Date(d));
+
+// New public repositories join the code section once they have a description on GitHub.
+Promise.all([content, github("users/aashishlamaz/repos?sort=pushed&per_page=10")])
+  .then(([d, repos]) => {
+    if (!d) return;
+    const skip = [...d.code.map((c) => c.link.split("/").pop()), ...d.hiddenRepos].map((n) => n.toLowerCase());
+    const fresh = repos.filter((r) => !r.fork && r.description && !skip.includes(r.name.toLowerCase()));
+    document.getElementById("repo-list").append(...fresh.map((r) => card({
+      title: r.name.replace(/-/g, " "), text: r.description, state: r.language, link: r.html_url, label: "View the code",
+    })));
+  })
+  .catch(() => {});
+
+// The latest changes to the listed projects, straight from GitHub.
+content.then((d) => d && Promise.allSettled(d.code.map((c) =>
+  github("repos/" + c.link.split("/").slice(-2).join("/") + "/commits?per_page=5").then((list) => list.map((x) => ({ ...x, project: c.title }))))))
+  .then((results) => {
+    const list = (results || []).flatMap((r) => r.value || [])
+      .sort((a, b) => b.commit.author.date.localeCompare(a.commit.author.date)).slice(0, 6);
+    if (!list.length) return;
+    document.getElementById("log").replaceChildren(...list.map((x) => {
+      const li = document.createElement("li"), a = document.createElement("a"), t = document.createElement("span");
+      a.href = x.html_url;
+      a.textContent = x.commit.message.split("\n")[0];
+      t.textContent = `${x.project}, ${day(x.commit.author.date)}`;
+      li.append(a, t);
+      return li;
+    }));
+    document.getElementById("updates").hidden = false;
   })
   .catch(() => {});
 

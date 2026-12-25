@@ -2,9 +2,11 @@
 
 Personal site: plain HTML, CSS and JavaScript, with no build step.
 
+Live: https://aashishlamaz.github.io/portfolio/
+
 - **Change the colour:** edit `--brand` in `assets/brand.css`.
 - **Add a project, Marsaic product, tool, blog post or video:** edit `assets/projects.json`. A project with an `image` shows as a large picture card.
-- **Latest code:** new public repositories appear automatically once they have a description on GitHub.
+- **Code section:** edit `code` in `assets/projects.json`. New public repositories also appear once they have a description on GitHub, unless listed in `hiddenRepos`. The list of changes comes from GitHub automatically.
 
 Preview it locally, then open http://localhost:8000:
 
