@@ -2,7 +2,9 @@ const root = document.documentElement;
 const themeBtn = document.getElementById("theme");
 function setTheme(t) {
   root.dataset.theme = t;
-  themeBtn.textContent = t === "dark" ? "Light mode" : "Dark mode";
+  const other = t === "dark" ? "Light" : "Dark";
+  themeBtn.textContent = other;
+  themeBtn.setAttribute("aria-label", `Switch to ${other.toLowerCase()} mode`);
 }
 let saved = null;
 try { saved = localStorage.getItem("theme"); } catch {}
@@ -66,8 +68,8 @@ const content = loadJson("assets/projects.json")
 fetch("https://api.github.com/users/aashishlamaz/repos?sort=pushed&per_page=6")
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
   .then(async (repos) => {
-    const listed = (await content).projects.map((p) => p.link);
-    const mine = repos.filter((r) => !r.fork && r.description && !listed.includes(r.html_url));
+    const listed = (await content).projects.map((p) => p.link.split("/").filter(Boolean).pop().toLowerCase());
+    const mine = repos.filter((r) => !r.fork && r.description && !listed.includes(r.name.toLowerCase()));
     if (!mine.length) return;
     const fmt = new Intl.DateTimeFormat("en", { day: "numeric", month: "short", year: "numeric" });
     document.getElementById("repo-list").replaceChildren(
@@ -92,6 +94,12 @@ share.addEventListener("click", async () => {
     if (e.name !== "AbortError") share.textContent = "Copy the link from the address bar";
   }
 });
+
+const menu = document.getElementById("menu"), nav = document.getElementById("nav");
+const openMenu = (on) => { nav.classList.toggle("open", on); menu.setAttribute("aria-expanded", on); menu.textContent = on ? "Close" : "Menu"; };
+menu.addEventListener("click", () => openMenu(!nav.classList.contains("open")));
+nav.addEventListener("click", (e) => { if (e.target.closest("a")) openMenu(false); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") openMenu(false); });
 
 const links = [...document.querySelectorAll("nav a")];
 const targets = links.map((a) => document.querySelector(a.hash));

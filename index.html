@@ -10,12 +10,12 @@
     <meta property="og:title" content="Aashish Lama" />
     <meta property="og:description" content="Aashish Lama is an HR and admin professional with over 7 years of experience, and Project Manager at Marsaic, which makes free HR, payroll, property and finance software." />
     <meta property="og:url" content="https://aashishlamaz.github.io/portfolio/" />
-    <meta property="og:image" content="https://aashishlamaz.github.io/portfolio/assets/img/share.jpg" />
+    <meta property="og:image" content="https://aashishlamaz.github.io/portfolio/assets/img/share.jpg?v=2" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="assets/brand.css" />
-    <link rel="stylesheet" href="assets/site.css" />
+    <link rel="stylesheet" href="assets/brand.css?v=2" />
+    <link rel="stylesheet" href="assets/site.css?v=2" />
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"Person","name":"Aashish Lama","url":"https://aashishlamaz.github.io/portfolio/","image":"https://aashishlamaz.github.io/portfolio/assets/img/aashish-lama.jpg","jobTitle":"Project Manager","worksFor":{"@type":"Organization","name":"Marsaic","url":"https://marsaic.com/"},"sameAs":["https://www.linkedin.com/in/aashishlamaz/","https://www.youtube.com/channel/UCPl-Zn-MVaTrHcnYrc1Pz-g","https://github.com/aashishlamaz"]}
+      {"@context":"https://schema.org","@type":"Person","name":"Aashish Lama","url":"https://aashishlamaz.github.io/portfolio/","image":"https://aashishlamaz.github.io/portfolio/assets/img/aashish-lama.png","jobTitle":"Project Manager","worksFor":{"@type":"Organization","name":"Marsaic","url":"https://marsaic.com/"},"sameAs":["https://www.linkedin.com/in/aashishlamaz/","https://www.youtube.com/channel/UCPl-Zn-MVaTrHcnYrc1Pz-g","https://github.com/aashishlamaz"]}
     </script>
   </head>
   <body>
@@ -23,10 +23,11 @@
     <header>
       <div class="wrap">
         <a class="logo" href="#top">Aashish Lama</a>
-        <nav aria-label="Main">
-          <a href="#marsaic">Marsaic</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#videos">Videos</a><a href="#contact">Contact</a>
+        <nav id="nav" aria-label="Main">
+          <a href="#about">About</a><a href="#marsaic">Marsaic</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#videos">Videos</a><a href="#contact">Contact</a>
         </nav>
-        <button class="theme" id="theme" type="button">Dark mode</button>
+        <button class="theme" id="theme" type="button" aria-label="Switch to dark mode">Dark</button>
+        <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       </div>
     </header>
     <main id="top">
@@ -39,8 +40,28 @@
             <a class="btn" href="#contact">Contact me</a>
           </div>
         </div>
-        <img src="assets/img/aashish-lama.jpg" width="880" height="1100" alt="Aashish Lama smiling at a cafe table in the evening" />
+        <img src="assets/img/aashish-lama.png" width="278" height="278" alt="Aashish Lama in a grey suit and glasses, seated on a white sofa" />
       </div></div>
+      <section id="about">
+        <div class="wrap story">
+          <h2>From data entry to leading software projects</h2>
+          <div>
+            <p>I started in Kathmandu in 2017, entering data at NIDC Capital and working in operations at a travel company. HR and admin work at Lama Apparel came next.</p>
+            <p>At Techminds Network I grew from Executive Assistant to HRMS Officer to Senior Administrative Officer. I led the rollout of its HR software from scratch and supported more than 70 branches.</p>
+            <p>I've worked in Dubai since 2025, first in recruitment and administration while advising businesses on moving their HR and office work to digital systems. Today I'm a Project Manager at Marsaic, where that experience goes into free software for other teams.</p>
+          </div>
+        </div>
+      </section>
+      <section id="help" class="tint">
+        <div class="wrap">
+          <h2>What I can help you with</h2>
+          <div class="grid">
+          <article class="card"><h3>Set up HR software</h3><p>Move attendance, leave, payroll and employee records out of spreadsheets and into one system.</p><a href="mailto:aashishlama805@gmail.com?subject=Setting%20up%20HR%20software">Email me about HR software</a></article>
+          <article class="card"><h3>Organise office operations</h3><p>Put order into purchasing, vendors, assets, inventory and support for several branches.</p><a href="mailto:aashishlama805@gmail.com?subject=Office%20operations">Email me about operations</a></article>
+          <article class="card"><h3>Run a software project</h3><p>Turn what your team needs into a clear plan, then keep people and dates on track until launch.</p><a href="mailto:aashishlama805@gmail.com?subject=A%20software%20project">Email me about a project</a></article>
+          </div>
+        </div>
+      </section>
       <section id="marsaic">
         <div class="wrap">
           <h2>What I lead at Marsaic</h2>
@@ -58,7 +79,10 @@
       <section id="projects">
         <div class="wrap">
           <h2>Projects</h2>
-          
+          <article class="case"><h3>HR software, from nothing to launch</h3><div><p>I started the HR software rollout at Techminds and led it from setup to launch across the organization. I also worked with a version 3 upgrade that added location-based attendance and employee self-service.</p><ul><li>System setup and workflow design</li><li>Launch across the organization</li><li>Self-service for payroll, documents and leave balances</li></ul></div></article>
+          <article class="case"><h3>Asset tracking across 70+ branches</h3><div><p>I oversaw company assets from the day they were bought to the day they were disposed of, with one structured way of tracking them.</p><ul><li>Records that supported compliance</li><li>Clear figures for financial reporting</li></ul></div></article>
+          <article class="case"><h3>Workforce reports in Excel</h3><div><p>I built PivotTable dashboards that management used in its reporting.</p><ul><li>Headcount</li><li>Attrition</li><li>New joiners</li></ul></div></article>
+          <h3>Projects you can open</h3>
           <div class="grid" data-list="projects"></div>
         </div>
       </section>
@@ -137,6 +161,6 @@
       </section>
     </main>
     <footer><div class="wrap">© <span id="year">2026</span> Aashish Lama</div></footer>
-    <script src="assets/site.js"></script>
+    <script src="assets/site.js?v=2"></script>
   </body>
 </html>
