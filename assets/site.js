@@ -41,8 +41,20 @@ function card({ title, text, link, label, state, icon }) {
 }
 
 // Cards come from projects.json: edit that file to add or change a project.
-const content = fetch("assets/projects.json")
-  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+async function loadJson(url, tries = 4) {
+  for (let i = 1; ; i++) {
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(r.status);
+      return await r.json();
+    } catch (e) {
+      if (i >= tries) throw e;
+      await new Promise((done) => setTimeout(done, 400 * i));
+    }
+  }
+}
+
+const content = loadJson("assets/projects.json")
   .then((d) => {
     document.querySelectorAll("[data-list]").forEach((el) => el.replaceChildren(...d[el.dataset.list].map(card)));
     return d;
