@@ -1,0 +1,12 @@
+{
+  "projects": [
+    {"title": "UAE Cost of Living Calculator", "text": "Estimate a monthly budget for living in the UAE and track personal expenses.", "link": "https://github.com/aashishlamaz/UAE-Cost-of-Living-Calculator", "label": "View the code"},
+    {"title": "Sales Dashboard", "text": "A sales reporting dashboard built with React.", "link": "https://github.com/aashishlamaz/sales-dashboard", "label": "View the code"},
+    {"title": "Asset tracking across 70+ branches", "text": "Oversaw assets from procurement to disposal, with structured tracking that supported compliance and financial reporting."},
+    {"title": "HRMS v3 upgrade", "text": "Worked with an upgrade that added geo-fenced attendance and employee self-service for payroll, documents and leave balances."},
+    {"title": "Workforce analysis in Excel", "text": "PivotTable dashboards for headcount, attrition and new joiners, used in management reporting."}
+  ],
+  "marsaic": [
+    {"title": "Marsaic Clean Copy", "text": "A browser extension that copies any page link without the tracking codes. No account and no data collection.", "state": "In testing"}
+  ]
+}
