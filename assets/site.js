@@ -1,20 +1,3 @@
-const root = document.documentElement;
-const themeBtn = document.getElementById("theme");
-function setTheme(t) {
-  root.dataset.theme = t;
-  const other = t === "dark" ? "Light" : "Dark";
-  themeBtn.textContent = other;
-  themeBtn.setAttribute("aria-label", `Switch to ${other.toLowerCase()} mode`);
-}
-let saved = null;
-try { saved = localStorage.getItem("theme"); } catch {}
-setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
-themeBtn.addEventListener("click", () => {
-  const t = root.dataset.theme === "dark" ? "light" : "dark";
-  setTheme(t);
-  try { localStorage.setItem("theme", t); } catch {}
-});
-
 function card({ title, text, link, label, state, icon }) {
   const el = document.createElement("article");
   el.className = "card";
@@ -42,6 +25,26 @@ function card({ title, text, link, label, state, icon }) {
   return el;
 }
 
+// A project with an image is shown as a large picture card.
+function job({ title, kind, text, link, label, image }) {
+  const el = document.createElement("article"), body = document.createElement("div"), img = document.createElement("img");
+  el.className = "job";
+  Object.assign(img, { src: image, width: 1280, height: 740, loading: "lazy", alt: `Screenshot of ${title}` });
+  const add = (tag, value, cls = "") => {
+    const n = document.createElement(tag);
+    n.textContent = value;
+    n.className = cls;
+    body.append(n);
+    return n;
+  };
+  add("p", kind, "kind");
+  add("h3", title);
+  add("p", text);
+  add("a", label).href = link;
+  el.append(img, body);
+  return el;
+}
+
 // Cards come from projects.json: edit that file to add or change a project.
 async function loadJson(url, tries = 4) {
   for (let i = 1; ; i++) {
@@ -58,7 +61,7 @@ async function loadJson(url, tries = 4) {
 
 const content = loadJson("assets/projects.json")
   .then((d) => {
-    document.querySelectorAll("[data-list]").forEach((el) => el.replaceChildren(...d[el.dataset.list].map(card)));
+    document.querySelectorAll("[data-list]").forEach((el) => el.replaceChildren(...d[el.dataset.list].map((x) => (x.image ? job(x) : card(x)))));
     return d;
   })
   .catch(() => ({ projects: [] }));

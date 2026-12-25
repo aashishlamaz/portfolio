@@ -84,16 +84,36 @@
   ],
   "projects": [
     {
-      "title": "UAE Salary Calculator",
-      "text": "See what's left of a UAE salary, set a budget, track spending and compare all seven emirates.",
-      "link": "https://aashishlamaz.github.io/UAE-Cost-of-Living-Calculator/",
-      "label": "Open the calculator"
+      "title": "Marsaic HRM",
+      "kind": "HR and payroll",
+      "text": "Employee records, timesheets, payroll and payslips in one place, with tax tables for 14 countries.",
+      "link": "https://marsaic.com/products/hrm",
+      "label": "See HRM",
+      "image": "assets/img/work-hrm.webp"
     },
     {
-      "title": "Sales Dashboard",
-      "text": "A sales reporting dashboard built with React.",
-      "link": "https://github.com/aashishlamaz/sales-dashboard",
-      "label": "View the code"
+      "title": "UAE Salary Calculator",
+      "kind": "Free web tool",
+      "text": "See what's left of a UAE salary, set a budget, track spending and compare all seven emirates.",
+      "link": "https://aashishlamaz.github.io/UAE-Cost-of-Living-Calculator/",
+      "label": "Open the calculator",
+      "image": "assets/img/work-calc.webp"
+    },
+    {
+      "title": "Marsaic Property Management",
+      "kind": "Rent and tenants",
+      "text": "Track units, tenants, leases and cheques, with a rent schedule that builds itself.",
+      "link": "https://marsaic.com/products/property-management",
+      "label": "See Property Management",
+      "image": "assets/img/work-property.webp"
+    },
+    {
+      "title": "Marsaic Finance",
+      "kind": "Money management",
+      "text": "Wallets, budgets, bills, invoices and stock for personal and business money.",
+      "link": "https://marsaic.com/products/finance",
+      "label": "See Finance",
+      "image": "assets/img/work-finance.webp"
     }
   ],
   "videos": [
