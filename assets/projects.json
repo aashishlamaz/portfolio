@@ -100,6 +100,14 @@
       "image": "assets/img/work-calc.webp"
     },
     {
+      "title": "Sales Dashboard",
+      "kind": "Data and reporting",
+      "text": "Open a sales file to see totals, trends, best products and regions. The file never leaves your browser.",
+      "link": "sales-dashboard/",
+      "label": "Open the dashboard",
+      "image": "assets/img/work-sales.webp"
+    },
+    {
       "title": "Marsaic Property Management",
       "kind": "Rent and tenants",
       "text": "Track units, tenants, leases and cheques, with a rent schedule that builds itself.",
@@ -147,6 +155,13 @@
       "label": "View the code"
     },
     {
+      "title": "Sales Dashboard",
+      "text": "Reads a CSV file and compares each period with the one before. Its calculations have automatic tests.",
+      "state": "React, Vite and Recharts",
+      "link": "https://github.com/aashishlamaz/sales-dashboard",
+      "label": "View the code"
+    },
+    {
       "title": "This website",
       "text": "Project cards, videos and blog links all load from one data file, so it's quick to update.",
       "state": "HTML, CSS and JavaScript",
@@ -155,7 +170,6 @@
     }
   ],
   "hiddenRepos": [
-    "sales-dashboard",
     "biz-analysis"
   ]
 }

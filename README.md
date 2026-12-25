@@ -13,3 +13,5 @@ Preview it locally, then open http://localhost:8000:
 ```bash
 python3 -m http.server 8000
 ```
+
+The `sales-dashboard` folder is the built version of https://github.com/aashishlamaz/sales-dashboard. To update it, run `npm run build` there and replace this folder with its `dist` folder.
