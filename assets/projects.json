@@ -1,4 +1,87 @@
 {
+  "marsaic": [
+    {
+      "title": "HRM",
+      "text": "Free HR and payroll: employees, timesheets, payroll and payslips.",
+      "link": "https://marsaic.com/products/hrm",
+      "label": "See HRM",
+      "icon": "hrm"
+    },
+    {
+      "title": "Property Management",
+      "text": "Free rent and tenant software: units, leases, rent and cheques.",
+      "link": "https://marsaic.com/products/property-management",
+      "label": "See Property Management",
+      "icon": "property"
+    },
+    {
+      "title": "Finance",
+      "text": "Free money manager: wallets, budgets, invoices and stock.",
+      "link": "https://marsaic.com/products/finance",
+      "label": "See Finance",
+      "icon": "finance"
+    },
+    {
+      "title": "Asset Management",
+      "text": "Free asset register with QR labels, depreciation and branch access.",
+      "link": "https://marsaic.com/products/asset-management",
+      "label": "See Asset Management",
+      "icon": "asset"
+    },
+    {
+      "title": "Resume Builder",
+      "text": "Free CV maker with country formats, PDF and Word.",
+      "link": "https://marsaic.com/products/resume-builder",
+      "label": "See Resume Builder",
+      "icon": "resume"
+    },
+    {
+      "title": "Health",
+      "text": "Blood sugar and blood pressure tracker with notes and charts.",
+      "link": "https://marsaic.com/products/health",
+      "label": "See Health",
+      "icon": "health"
+    }
+  ],
+  "tools": [
+    {
+      "title": "UAE gratuity calculator",
+      "text": "Work out end-of-service pay from a basic salary and dates.",
+      "link": "https://marsaic.com/hrm/gratuitycalculator/",
+      "label": "Open the calculator"
+    },
+    {
+      "title": "Salary calculator",
+      "text": "Take-home pay after tax and social security in 26 countries.",
+      "link": "https://marsaic.com/hrm/salarycalculator/",
+      "label": "Open the calculator"
+    },
+    {
+      "title": "Clean Copy extension",
+      "text": "Copies any page link without the tracking codes. No account and no data collection.",
+      "state": "In testing"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Take-home pay in 26 countries",
+      "text": "How much salary you keep after tax and social security, with 2026 rates.",
+      "link": "https://marsaic.com/blog/take-home-pay-calculator-26-countries/",
+      "label": "Read the guide"
+    },
+    {
+      "title": "Resume format by country",
+      "text": "What employers expect in the US, UK, Europe, the Gulf and Asia.",
+      "link": "https://marsaic.com/blog/resume-format-by-country/",
+      "label": "Read the guide"
+    },
+    {
+      "title": "What is business operation management software?",
+      "text": "What it does, and how it differs from ERP and accounting software.",
+      "link": "https://marsaic.com/blog/business-operation-management-software/",
+      "label": "Read the guide"
+    }
+  ],
   "projects": [
     {
       "title": "UAE Cost of Living Calculator",
@@ -25,59 +108,26 @@
       "text": "PivotTable dashboards for headcount, attrition and new joiners, used in management reporting."
     }
   ],
-  "marsaic": [
+  "videos": [
     {
-      "title": "HRM",
-      "text": "Free HR and payroll: employees, timesheets, payroll and payslips.",
-      "link": "https://marsaic.com/products/hrm",
-      "label": "See HRM"
+      "title": "Is this the end of taxi drivers in Dubai?",
+      "link": "https://www.youtube.com/shorts/9UFmCZxSCMw",
+      "label": "Watch on YouTube"
     },
     {
-      "title": "Property Management",
-      "text": "Free rent and tenant software: units, leases, rent and cheques.",
-      "link": "https://marsaic.com/products/property-management",
-      "label": "See Property Management"
+      "title": "Fake call from Dubai Police in Google Meet",
+      "link": "https://www.youtube.com/shorts/LB3lDunwlyU",
+      "label": "Watch on YouTube"
     },
     {
-      "title": "Finance",
-      "text": "Free money manager: wallets, budgets, invoices and stock.",
-      "link": "https://marsaic.com/products/finance",
-      "label": "See Finance"
+      "title": "Why I struggled with my first Dubai salary",
+      "link": "https://www.youtube.com/shorts/YArNG-ukNLY",
+      "label": "Watch on YouTube"
     },
     {
-      "title": "Asset Management",
-      "text": "Free asset register with QR labels, depreciation and branch access.",
-      "link": "https://marsaic.com/products/asset-management",
-      "label": "See Asset Management"
-    },
-    {
-      "title": "Resume Builder",
-      "text": "Free CV maker with country formats, PDF and Word.",
-      "link": "https://marsaic.com/products/resume-builder",
-      "label": "See Resume Builder"
-    },
-    {
-      "title": "Health",
-      "text": "Blood sugar and blood pressure tracker with notes and charts.",
-      "link": "https://marsaic.com/products/health",
-      "label": "See Health"
-    },
-    {
-      "title": "UAE gratuity calculator",
-      "text": "Work out end-of-service pay from a basic salary and dates.",
-      "link": "https://marsaic.com/hrm/gratuitycalculator/",
-      "label": "Open the calculator"
-    },
-    {
-      "title": "Salary calculator",
-      "text": "Take-home pay after tax and social security in 26 countries.",
-      "link": "https://marsaic.com/hrm/salarycalculator/",
-      "label": "Open the calculator"
-    },
-    {
-      "title": "Clean Copy extension",
-      "text": "Copies any page link without the tracking codes. No account and no data collection.",
-      "state": "In testing"
+      "title": "Dubai work life",
+      "link": "https://www.youtube.com/shorts/dIGcQd4TY9g",
+      "label": "Watch on YouTube"
     }
   ]
 }

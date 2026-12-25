@@ -13,9 +13,19 @@ themeBtn.addEventListener("click", () => {
   try { localStorage.setItem("theme", t); } catch {}
 });
 
-function card({ title, text, link, label, state }) {
+function card({ title, text, link, label, state, icon }) {
   const el = document.createElement("article");
   el.className = "card";
+  if (icon) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    const use = document.createElementNS(ns, "use");
+    use.setAttribute("href", "#i-" + icon);
+    svg.setAttribute("class", "icon " + icon);
+    svg.setAttribute("aria-hidden", "true");
+    svg.append(use);
+    el.append(svg);
+  }
   const add = (tag, value, cls) => {
     const n = document.createElement(tag);
     n.textContent = value;
@@ -34,8 +44,7 @@ function card({ title, text, link, label, state }) {
 const content = fetch("assets/projects.json")
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
   .then((d) => {
-    document.getElementById("project-list").replaceChildren(...d.projects.map(card));
-    document.getElementById("marsaic-list").replaceChildren(...d.marsaic.map(card));
+    document.querySelectorAll("[data-list]").forEach((el) => el.replaceChildren(...d[el.dataset.list].map(card)));
     return d;
   })
   .catch(() => ({ projects: [] }));

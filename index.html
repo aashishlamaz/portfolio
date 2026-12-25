@@ -19,38 +19,47 @@
     </script>
   </head>
   <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-hrm" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-property" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5M9 11h.01M15 11h.01"/></symbol><symbol id="i-finance" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 6-7"/></symbol><symbol id="i-health" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8zM7 12h2.5l1.5-2.5 2 4 1.5-1.5H17"/></symbol><symbol id="i-asset" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></symbol><symbol id="i-resume" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h6M9 9h2"/></symbol></svg>
     <header>
       <div class="wrap">
         <a class="logo" href="#top">Aashish Lama</a>
         <nav aria-label="Main">
-          <a href="#marsaic">Marsaic</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+          <a href="#marsaic">Marsaic</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#videos">Videos</a><a href="#contact">Contact</a>
         </nav>
         <button class="theme" id="theme" type="button">Dark mode</button>
       </div>
     </header>
     <main id="top">
-      <div class="wrap hero">
+      <div class="top"><div class="wrap hero">
         <div>
           <h1>Hi, I'm Aashish Lama</h1>
-          <p>I lead the products at Marsaic, which makes free HR, payroll, property and finance software. I bring over 7 years of running HR, admin and office systems.</p>
+          <p>I'm a Project Manager at Marsaic in Dubai, where I lead the design and delivery of free HR, payroll, property and finance software. I bring over 7 years in HR, admin and office operations.</p>
           <div class="row">
             <a class="btn main" href="https://marsaic.com/">Visit Marsaic</a>
             <a class="btn" href="assets/MyCV.pdf" download>Download CV</a>
           </div>
         </div>
-        <img src="assets/img/aashish-lama.jpg" width="880" height="1100" alt="Aashish Lama standing on a mountain road lined with pine trees" />
-      </div>
-      <section id="marsaic" class="marsaic">
+        <img src="assets/img/aashish-lama.jpg" width="880" height="1100" alt="Aashish Lama smiling at a cafe table in the evening" />
+      </div></div>
+      <section id="marsaic">
         <div class="wrap">
           <h2>What I lead at Marsaic</h2>
-          <p class="lead">Free business software and everyday tools, from payroll to resumes.</p>
-          <div class="grid" id="marsaic-list"></div>
+          <p class="lead">Free software that replaces spreadsheets and paperwork.</p>
+          <div class="grid" data-list="marsaic"></div>
+        </div>
+      </section>
+      <section id="tools" class="tint">
+        <div class="wrap">
+          <h2>Free tools</h2>
+          <p class="lead">No sign-up needed.</p>
+          <div class="grid" data-list="tools"></div>
         </div>
       </section>
       <section id="projects">
         <div class="wrap">
           <h2>Projects</h2>
-          <div class="grid" id="project-list"></div>
+          
+          <div class="grid" data-list="projects"></div>
         </div>
       </section>
       <section id="code" hidden>
@@ -63,13 +72,28 @@
         <div class="wrap">
           <h2>Experience</h2>
           <ol class="jobs">
-          <li><time>Jul 2024 – Present</time><div><h3>Senior Admin Officer</h3><p>Techminds Network Ltd, Lalitpur</p></div></li>
+          <li><time>Now</time><div><h3>Project Manager</h3><p>Marsaic, Dubai</p></div></li>
+          <li><time>From Jul 2024</time><div><h3>Senior Admin Officer</h3><p>Techminds Network Ltd, Lalitpur</p></div></li>
           <li><time>Nov 2022 – Jul 2024</time><div><h3>HRMS Officer</h3><p>Techminds Network Ltd, Lalitpur</p></div></li>
           <li><time>Jul 2021 – Nov 2022</time><div><h3>Executive Assistant</h3><p>Techminds Network Ltd, Lalitpur</p></div></li>
           <li><time>Oct 2019 – Jul 2021</time><div><h3>HR/Admin Assistant</h3><p>Lama Apparel, Kathmandu</p></div></li>
           <li><time>Sep 2017 – Sep 2019</time><div><h3>Operation Assistant</h3><p>Speedy Tourism &amp; Travels, Kathmandu</p></div></li>
           <li><time>May 2017 – Sep 2021</time><div><h3>Data Entry Associate</h3><p>NIDC Capital (now Laxmi Sunrise Bank), Kathmandu</p></div></li>
           </ol>
+        </div>
+      </section>
+      <section id="blog" class="tint">
+        <div class="wrap">
+          <h2>From the Marsaic blog</h2>
+          
+          <div class="grid" data-list="posts"></div>
+        </div>
+      </section>
+<section id="videos">
+        <div class="wrap">
+          <h2>Life and work in Dubai, on video</h2>
+          
+          <div class="grid four" data-list="videos"></div>
         </div>
       </section>
       <section id="skills">
@@ -86,7 +110,7 @@
         <div class="wrap">
           <h2>Education and certifications</h2>
           <p class="lead">Bachelor of Business Studies, Tribhuvan University. In progress, CGPA 3.20+.</p>
-          <div class="grid">
+          <div class="grid four">
           <article class="card"><h3>Oracle HCM Cloud Foundation</h3><p>Oracle, March 2025</p></article>
           <article class="card"><h3>Generative AI for Project Managers</h3><p>Project Management Institute, March 2025</p></article>
           <article class="card"><h3>Administrative Professional Foundations</h3><p>LinkedIn Learning, May 2025</p></article>
@@ -94,9 +118,10 @@
           </div>
         </div>
       </section>
-      <section id="contact">
+      <section id="contact" class="cta">
         <div class="wrap">
-          <h2>Contact</h2>
+          <h2>Let's talk</h2>
+          <p class="lead">Ask about Marsaic, a project or a role.</p>
           <div class="row">
             <a class="btn main" href="mailto:aashishlama805@gmail.com?subject=Hello%20Aashish">Email me</a>
             <a class="btn" href="https://wa.me/9779869184958">WhatsApp</a>
